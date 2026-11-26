@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adiquon — Software &amp; systems</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316151a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f6f4ee' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#work">Skip to work</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">A</span>
+      <span>Adiquon</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-out" href="https://github.com/Adiquon513" target="_blank" rel="noopener">GitHub<span aria-hidden="true"> &#8599;</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Independent builder &middot; software, data &amp; interfaces</p>
+      <h1>I build small, sharp tools for <em>messy</em> real-world problems.</h1>
+      <p class="lede">
+        I'm Adiquon. I take a problem the whole way &mdash; the interface people actually touch, the
+        pipeline behind it, and the payments, storage and tests that make it hold up. Lately that has
+        meant document extraction for personal finance and an interactive research site for a
+        biomedical wearable.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#work">View work</a>
+        <a class="btn btn-ghost" href="https://github.com/Adiquon513" target="_blank" rel="noopener">GitHub</a>
+      </div>
+
+      <dl class="facts">
+        <div>
+          <dt>Currently</dt>
+          <dd>Statementsheet</dd>
+        </div>
+        <div>
+          <dt>Toolkit</dt>
+          <dd>TypeScript &middot; Python &middot; Postgres</dd>
+        </div>
+        <div>
+          <dt>Working style</dt>
+          <dd>Solo, end to end</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-label">01 &mdash; Selected work</p>
+        <h2>Two products, built from nothing.</h2>
+      </div>
+
+      <div class="projects">
+        <article class="card">
+          <div class="card-top">
+            <span class="card-index">01</span>
+            <span class="card-meta">Self-serve product &middot; 2026</span>
+          </div>
+          <h3>Statementsheet</h3>
+          <p class="card-desc">
+            A paid service that turns bank-statement PDFs into clean CSV and Excel files. Customers
+            upload a statement, see a five-row preview and a validation report, pay once through
+            Stripe Checkout, then download their data. Parsing is deterministic &mdash; no model
+            guessing &mdash; and uploaded files are deleted 24 hours after upload.
+          </p>
+          <ul class="bullet-list">
+            <li>A raw-body, signature-verified Stripe webhook is the only thing that can unlock downloads; replays are idempotent.</li>
+            <li>Postgres schema with migrations, private storage namespaces and lease-based job claiming.</li>
+            <li>Tests cover extraction fixtures, money and date rules, and cross-user authorization.</li>
+          </ul>
+          <div class="chips">
+            <span>Next.js</span><span>TypeScript</span><span>Python</span><span>Postgres</span><span>Stripe</span><span>Docker</span>
+          </div>
+          <p class="card-note">Private build &mdash; source and demo not public.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="card-index">02</span>
+            <span class="card-meta">Interactive research site &middot; 2026</span>
+          </div>
+          <h3>WCVS &mdash; The Autonomic Bridge</h3>
+          <p class="card-desc">
+            A single-page research report for a wearable cryothermal&ndash;vibrotactile device,
+            exploring a non-electrical route to the autonomic nervous system. The narrative runs
+            from mechanism and evidence through protocol and build log, with a browser-based session
+            simulation of HRV, skin conductance and respiration.
+          </p>
+          <ul class="bullet-list">
+            <li>Long-form technical narrative designed to stay readable and honest about what the device does not claim.</li>
+            <li>Live session readout and build-log gallery, all in plain HTML, CSS and vanilla JavaScript.</li>
+            <li>Calm, instrument-like visual language with light and dark themes.</li>
+          </ul>
+          <div class="chips">
+            <span>HTML</span><span>CSS</span><span>Vanilla JS</span><span>Simulation</span>
+          </div>
+          <a class="card-link" href="https://vns-poajc.vercel.app" target="_blank" rel="noopener">
+            Open the site <span aria-hidden="true">&#8599;</span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="wrap about">
+      <div class="section-head">
+        <p class="section-label">02 &mdash; About</p>
+        <h2>Comfortable on both sides of the boundary.</h2>
+      </div>
+
+      <div class="about-body">
+        <p>
+          I like problems where the hard part isn't the framework. A bank statement that is technically
+          a PDF but visually a table with no table; a research proposal that needs to be convincing
+          without overclaiming; a checkout flow that has to fail safely. Most of my work is deciding
+          what <em>not</em> to build, then making the smaller thing actually correct.
+        </p>
+        <p>
+          I work solo and end to end: schema and migrations, the extraction worker, the API surface,
+          the interface, the payment path, the deployment. I write tests where a mistake would be
+          expensive rather than everywhere, and I prefer boring, inspectable systems to clever ones.
+        </p>
+
+        <div class="toolkit">
+          <div>
+            <h4>Interface</h4>
+            <ul>
+              <li>TypeScript, Next.js, React</li>
+              <li>HTML, modern CSS, vanilla JS</li>
+              <li>Responsive and accessible by default</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Data &amp; backend</h4>
+            <ul>
+              <li>Python (pdfplumber, openpyxl)</li>
+              <li>Postgres schema design &amp; migrations</li>
+              <li>Node APIs, webhooks, background jobs</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Platform</h4>
+            <ul>
+              <li>Stripe Checkout &amp; webhook fulfilment</li>
+              <li>Docker, Fly.io, Vercel</li>
+              <li>Vitest, pytest, synthetic fixtures</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="wrap">
+      <div class="contact-card">
+        <p class="section-label light">03 &mdash; Contact</p>
+        <h2>Got something that needs building?</h2>
+        <p>
+          I'm open to product and contract work &mdash; document pipelines, internal tools,
+          small web apps. The quickest way to reach me is GitHub.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="https://github.com/Adiquon513" target="_blank" rel="noopener">github.com/Adiquon513</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>&copy; 2026 Adiquon</p>
+    <p>Plain HTML &amp; CSS &middot; Hosted on GitHub Pages</p>
+  </div>
+</footer>
+</body>
+</html>

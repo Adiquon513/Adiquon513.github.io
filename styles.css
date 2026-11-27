@@ -364,12 +364,6 @@ h3 {
   color: var(--ink-faint);
 }
 
-.project-note {
-  margin: 12px 0 0;
-  font-size: 0.8rem;
-  color: var(--ink-faint);
-}
-
 .text-link {
   display: inline-block;
   margin-top: 16px;
@@ -385,6 +379,62 @@ h3 {
 .text-link:hover {
   color: var(--ink);
   border-bottom-color: var(--ink);
+}
+
+/* ---------- websites side column ---------- */
+
+.work-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 228px;
+  gap: clamp(28px, 4vw, 56px);
+  align-items: start;
+}
+
+.sites {
+  position: sticky;
+  top: 96px;
+  padding-left: 22px;
+  border-left: 1px solid var(--line);
+}
+
+.site-list {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 18px;
+}
+
+.site-list a {
+  display: block;
+  text-decoration: none;
+}
+
+.site-name {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.site-list a:hover .site-name {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.site-desc {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.site-url {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.74rem;
+  color: var(--ink-faint);
 }
 
 /* ---------- prose ---------- */
@@ -451,6 +501,22 @@ h3 {
 
   .deco {
     display: none;
+  }
+
+  .work-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sites {
+    position: static;
+    padding: 22px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .site-list {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px 24px;
   }
 
   .split .section-head {

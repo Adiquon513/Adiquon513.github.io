@@ -191,7 +191,42 @@ h3 {
 /* ---------- hero ---------- */
 
 .hero {
-  padding: clamp(34px, 5vw, 58px) 0 clamp(56px, 8vw, 92px);
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: calc(100vh - 68px);
+  padding: clamp(28px, 4vw, 52px) 0 clamp(34px, 5vw, 60px);
+}
+
+@supports (min-height: 100svh) {
+  .hero {
+    min-height: calc(100svh - 68px);
+  }
+}
+
+.deco {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  color: var(--accent);
+  opacity: 0.17;
+}
+
+.deco svg {
+  position: absolute;
+  display: block;
+}
+
+.deco-a {
+  width: 168px;
+  top: 14px;
+  right: 2%;
+}
+
+.deco-b {
+  width: 128px;
+  bottom: 10px;
+  left: 0;
 }
 
 .hero-grid {
@@ -209,10 +244,17 @@ h3 {
   display: block;
   width: 100%;
   height: auto;
+  max-height: calc(100vh - 200px);
   aspect-ratio: 3 / 4;
   object-fit: cover;
   border-radius: var(--radius);
   background: var(--paper-soft);
+}
+
+@supports (min-height: 100svh) {
+  .portrait img {
+    max-height: calc(100svh - 200px);
+  }
 }
 
 .hero-copy {
@@ -390,6 +432,10 @@ h3 {
     grid-template-columns: 1fr;
   }
 
+  .hero {
+    min-height: 0;
+  }
+
   .hero-grid {
     gap: 34px;
   }
@@ -397,6 +443,14 @@ h3 {
   .portrait {
     max-width: 340px;
     margin: 0 auto;
+  }
+
+  .portrait img {
+    max-height: none;
+  }
+
+  .deco {
+    display: none;
   }
 
   .split .section-head {

@@ -1,0 +1,51 @@
+/* Build photos for the WCVS project card.
+   Kept separate from styles.css so the main sheet stays untouched. */
+
+.build-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 12px;
+  margin: 22px 0 4px;
+}
+
+.build-gallery figure {
+  margin: 0;
+}
+
+.build-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 50% 50%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper-soft);
+  filter: saturate(0.97);
+  transition: border-color 0.16s ease, transform 0.2s ease;
+}
+
+.build-gallery figure:hover img {
+  border-color: rgba(27, 42, 65, 0.3);
+  transform: translateY(-1px);
+}
+
+.build-gallery figcaption {
+  margin-top: 7px;
+  font-size: 0.7rem;
+  line-height: 1.42;
+  letter-spacing: 0.01em;
+  color: var(--ink-faint);
+}
+
+@media (max-width: 640px) {
+  .build-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .build-gallery figure:hover img {
+    transform: none;
+  }
+}

@@ -305,6 +305,16 @@ h3 {
 
 /* ---------- sections ---------- */
 
+section[id] {
+  scroll-margin-top: 84px;
+}
+
+@media (max-width: 620px) {
+  section[id] {
+    scroll-margin-top: 104px;
+  }
+}
+
 .section {
   padding: clamp(48px, 7vw, 80px) 0;
   border-top: 1px solid var(--line);

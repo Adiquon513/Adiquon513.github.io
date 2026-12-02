@@ -1,4 +1,4 @@
-/* Build photos for the WCVS project card.
+/* Build photos for the project cards.
    Kept separate from styles.css so the main sheet stays untouched. */
 
 .build-gallery {
@@ -6,6 +6,11 @@
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px 12px;
   margin: 22px 0 4px;
+}
+
+/* A project with only a pair of photos gets two larger tiles instead of a gap. */
+.build-gallery.is-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .build-gallery figure {
@@ -30,16 +35,9 @@
   transform: translateY(-1px);
 }
 
-.build-gallery figcaption {
-  margin-top: 7px;
-  font-size: 0.7rem;
-  line-height: 1.42;
-  letter-spacing: 0.01em;
-  color: var(--ink-faint);
-}
-
 @media (max-width: 640px) {
-  .build-gallery {
+  .build-gallery,
+  .build-gallery.is-pair {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
